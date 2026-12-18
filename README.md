@@ -1,8 +1,8 @@
 # Gstack
 
-My working set of 15 skills for Claude Code and Codex. I use them in T3 Code to pick up interrupted work, verify changes in a running app and decide what is ready to merge.
+My working set of 16 skills for Claude Code and Codex. I use them in T3 Code to pick up interrupted work, verify changes in a running app and decide what is ready to merge.
 
-A question I kept asking was *?Did we actually ship this??* A working local build, a green check, a merged PR and a live release are four different answers. Gstack keeps them separate.
+A question I kept asking was *Did we actually ship this?* A working local build, a green check, a merged PR and a live release are four different answers. Gstack keeps them separate.
 
 ## Try one skill
 
@@ -53,7 +53,14 @@ For manual installation, copy a whole skill folder into `~/.claude/skills/` or `
 | [research](skills/research/SKILL.md) | A local note with sources beside the claims they support. |
 | [to-questionnaire](skills/to-questionnaire/SKILL.md) | A questionnaire or interview guide focused on what the recipient can answer. |
 | [server-health](skills/server-health/SKILL.md) | A read-only report separating observed health, unknowns and next actions. |
+| [hex](skills/hex/SKILL.md) | Recover a dictated prompt, trace meeting decisions to timestamps or turn a narrated screen capture into a bug report. |
 | [signing-preflight](skills/signing-preflight/SKILL.md) | A document and recipient checklist before a human signs. |
+
+### Using Hex
+
+Install the [Hex app](https://anoma.ly/hex/) on the machine with your recordings. Check `hex --version` there. The skill is a single guide and works independently of the optional Hex skills. It does not configure recording or connect an MCP server.
+
+> Use Hex to find the point where we discussed the release date in yesterday's call. Separate confirmed dates from suggestions and cite the timestamps.
 
 ## Requirements and boundaries
 
@@ -65,12 +72,13 @@ Most skills are Markdown instructions. Available tools, explicit invocation and 
 
 ## Credits and licensing
 
-Four workflows are my own public versions: runtime-verify, pr-approval, server-health and signing-preflight. The other eleven build on the following work.
+Four workflows are my own public versions: runtime-verify, pr-approval, server-health and signing-preflight. The other twelve build on the following work.
 
 | Author and pinned source | Skills |
 | --- | --- |
 | [Matt Pocock](https://github.com/mattpocock/skills/tree/61703f8f71d668e40369940cc95e0d758d02e67b/skills) | research, retro, to-questionnaire, writing-for-agents |
 | [Theo Browne](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills) | catch-up, file-pr, babysit-pr |
 | [Lauren Tan](https://github.com/cursor/plugins/tree/21fd23b108e61ccfbc99f48a07a3168dbec8e052/pstack) | automate-me, blast-radius, correct, reflect |
+| [Hex by Christopher Langton](https://github.com/anomalyco/hex/tree/9ea101099afb4d017c28bac7cd1d3dd236418c56/skills/hex) | hex |
 
 Each adapted folder includes the upstream MIT notice. Changes include read-only catch-up, explicit approval boundaries, cross-client instructions and Windows support for the PR watcher. Gstack is available under the [MIT License](LICENSE). Please retain the original copyright and license notices when redistributing adapted skills.
