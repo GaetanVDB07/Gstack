@@ -1,0 +1,23 @@
+# Never commit credentials or local work products
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+*.sqlite*
+*.jsonl
+*.pdf
+*.docx
+*.xlsx
+*.mp4
+*.webm
+__pycache__/
+.venv/
+.DS_Store
+.vscode/
+.idea/
+.claude/
+.codex/
+evidence/
+reports/
