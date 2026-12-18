@@ -73,4 +73,4 @@ Four workflows are my own public versions: runtime-verify, pr-approval, server-h
 | [Theo Browne](https://github.com/t3dotgg/tstack/tree/b4260d887cf22bd26617cdf86847138577d46414/skills) | catch-up, file-pr, babysit-pr |
 | [Lauren Tan](https://github.com/cursor/plugins/tree/21fd23b108e61ccfbc99f48a07a3168dbec8e052/pstack) | automate-me, blast-radius, correct, reflect |
 
-Each adapted folder includes the upstream MIT notice. Changes include read-only catch-up, explicit approval boundaries, cross-client instructions and Windows support for the PR watcher. No additional repository-wide license is granted.
+Each adapted folder includes the upstream MIT notice. Changes include read-only catch-up, explicit approval boundaries, cross-client instructions and Windows support for the PR watcher. Gstack is available under the [MIT License](LICENSE). Please retain the original copyright and license notices when redistributing adapted skills.
