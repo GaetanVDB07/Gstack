@@ -1,6 +1,6 @@
 ---
 name: babysit-pr
-description: "Monitor a PR through CI and review when explicitly asked to babysit, watch a PR, volg deze PR op or hou de checks in de gaten. A one-time status question calls for one read."
+description: "Monitor a PR through CI and review when explicitly asked to babysit a PR, watch a PR, follow up on a PR or keep an eye on the checks. A one-time status question calls for one read."
 ---
 
 # Babysit a pull request

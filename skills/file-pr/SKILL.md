@@ -1,6 +1,6 @@
 ---
 name: file-pr
-description: "Prepare or open a pull request when asked to file a PR, write a PR description, maak een PR or stel een PR op. A request for text only stays local."
+description: "Prepare or open a pull request when asked to file a PR, write a PR description, make a PR or draft a PR. A request for text only stays local."
 ---
 
 # File a pull request

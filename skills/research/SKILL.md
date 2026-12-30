@@ -1,6 +1,6 @@
 ---
 name: research
-description: "Investigate a question using original sources and produce a cited local research note. Use for deep research, literature checks, API investigations, brononderzoek or controleer mijn bronnen. For a quick factual answer, respond directly."
+description: "Investigate a question using original sources and produce a cited local research note. Use for deep research, literature checks, API investigations, source research or check my sources. For a quick factual answer, respond directly."
 ---
 
 # Research

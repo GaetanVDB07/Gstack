@@ -1,6 +1,6 @@
 ---
 name: retro
-description: "On explicit request, review a coding session for avoidable tool calls, slow feedback, duplicated work and missed checks. Use for retro or evalueer deze werksessie."
+description: "On explicit request, review a coding session for avoidable tool calls, slow feedback, duplicated work and missed checks. Use for retro or evaluate this work session."
 disable-model-invocation: true
 ---
 

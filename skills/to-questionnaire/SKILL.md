@@ -1,6 +1,6 @@
 ---
 name: to-questionnaire
-description: "On explicit request, turn unresolved decisions or research goals into a questionnaire, vragenlijst or interviewleidraad for a supervisor, participant, client or colleague."
+description: "On explicit request, turn unresolved decisions or research goals into a questionnaire or interview guide for a supervisor, participant, client or colleague."
 disable-model-invocation: true
 ---
 

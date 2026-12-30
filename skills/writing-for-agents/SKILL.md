@@ -1,6 +1,6 @@
 ---
 name: writing-for-agents
-description: "Use when creating or revising a skill, an agent runbook, AGENTS.md or CLAUDE.md. Includes requests to improve skill triggers or schrijf instructies voor agents."
+description: "Use when creating or revising a skill, an agent runbook, AGENTS.md or CLAUDE.md. Includes requests to improve skill triggers or write instructions for agents."
 ---
 
 # Writing for agents

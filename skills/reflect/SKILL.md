@@ -1,6 +1,6 @@
 ---
 name: reflect
-description: "On explicit request, reflect on this session and propose improvements to existing skills. Also use for reflecteer op deze sessie or wat kunnen onze skills uit deze sessie leren."
+description: "On explicit request, reflect on this session and propose improvements to existing skills. Also use for what can our skills learn from this session."
 disable-model-invocation: true
 ---
 

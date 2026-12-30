@@ -1,6 +1,6 @@
 ---
 name: catch-up
-description: "Give a read-only briefing when asked to catch up on a task, thread, PR or document. Examples include catch me up, where did we leave off, praat me bij, waar waren we gebleven and wat is de stand van zaken. Skip unrelated uses of catch up."
+description: "Give a read-only briefing when asked to catch up on a task, thread, PR or document. Examples include catch me up, where did we leave off, bring me up to speed and what is the current status. Skip unrelated uses of catch up."
 ---
 
 # Catch up

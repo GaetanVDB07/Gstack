@@ -1,6 +1,6 @@
 ---
 name: hex
-description: "Use for Hex voice dictation, vocabulary fixes, meeting transcripts, audio transcription, narrated screen captures and Hex settings. Includes Dutch requests such as zoek in mijn Hex-dicteergeschiedenis. Skip hexadecimal and color questions."
+description: "Use for Hex voice dictation, vocabulary fixes, meeting transcripts, audio transcription, narrated screen captures and Hex settings. Includes requests such as search my Hex dictation history. Skip hexadecimal and color questions."
 ---
 
 # Hex
